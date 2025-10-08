@@ -1,0 +1,125 @@
+<div class="orlando-dashboard">
+  <aside class="od-sidebar" [class.collapsed]="isSidebarCollapsed">
+    <div class="od-brand">
+      <img src="assets/logo.png" alt="ARABIAN CHUNKS" class="od-logo" />
+      <span class="od-brand-name">ARABIAN CHUNKS</span>
+    </div>
+    <nav class="od-nav">
+      <a routerLink="/dashboard" class="od-nav-item active"><span>Dashboard</span></a>
+      <a routerLink="/staff" class="od-nav-item"><span>Staff</span></a>
+      <a routerLink="/payments" class="od-nav-item"><span>Payment voucher</span></a>
+      <a routerLink="/payroll" class="od-nav-item"><span>Payroll</span></a>
+      <a routerLink="/circulars" class="od-nav-item"><span>Circulars</span></a>
+      <a routerLink="/maintenance" class="od-nav-item"><span>Maintenance</span></a>
+      <a routerLink="/logistics" class="od-nav-item"><span>Logistics</span></a>
+      <a routerLink="/office-budget" class="od-nav-item"><span>Office budget</span></a>
+      <a routerLink="/stock" class="od-nav-item"><span>Stocks and inventory</span></a>
+      <a routerLink="/notifications" class="od-nav-item"><span>Notifications</span></a>
+      <a routerLink="/capacity" class="od-nav-item"><span>Capacity building</span></a>
+      <a routerLink="/procurements" class="od-nav-item"><span>Procurements</span></a>
+    </nav>
+    <div class="od-sidebar-bottom">
+      <div class="od-team"><span class="od-badge">5</span><span>Sales Team</span></div>
+      <a class="od-upgrade">Upgrade plan</a>
+      <div class="od-copy">© 2025 Orlando, Inc.</div>
+    </div>
+  </aside>
+
+  <section class="od-main">
+    <header class="od-topbar">
+      <button class="od-hamburger" (click)="toggleSidebar()" aria-label="Toggle sidebar">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="od-title">
+        <span class="od-welcome">Welcome {{ welcomeName }}!</span>
+        <span class="od-date">{{ todayDisplay }}</span>
+      </div>
+      <div class="od-actions">
+        <div class="od-search">
+          <span class="od-search-icon">🔎</span>
+          <input type="text" placeholder="Search here..." />
+        </div>
+        <div class="od-filters">
+          <button class="od-chip">Sep 11 – Oct 10</button>
+          <button class="od-chip">Monthly</button>
+          <button class="od-icon-btn" aria-label="Filter">⚙</button>
+          <button class="od-icon-btn" aria-label="Export">⤓</button>
+        </div>
+        <button class="od-icon-btn" aria-label="Notifications">🔔</button>
+        <div class="od-user" (click)="toggleUserMenu()">
+          <div class="od-avatar">OA</div>
+          <div class="od-user-meta">
+            <div class="od-user-name">Otain Ahmad</div>
+            <div class="od-user-role">Sales manager</div>
+          </div>
+          <div class="od-user-menu" *ngIf="showUserMenu">
+            <button class="od-menu-item">Profile</button>
+            <button class="od-menu-item">Settings</button>
+            <button class="od-menu-item danger" (click)="logout(); $event.stopPropagation()">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="od-grid">
+      <div class="od-kpis">
+        <div class="od-kpi"><div class="od-kpi-title">Total number of staff</div><div class="od-kpi-value">250</div><div class="od-kpi-sub">12 more than last quarter</div></div>
+        <div class="od-kpi"><div class="od-kpi-title">Total application</div><div class="od-kpi-value">200</div><div class="od-kpi-sub">20% more than last quarter</div></div>
+        <div class="od-kpi"><div class="od-kpi-title">Total projects</div><div class="od-kpi-value">38</div><div class="od-kpi-sub">4% more than last quarter</div></div>
+        <div class="od-kpi"><div class="od-kpi-title">Total departments</div><div class="od-kpi-value">8</div><div class="od-kpi-sub">Without changes</div></div>
+      </div>
+
+      <div class="od-panels">
+        <div class="od-card od-donut">
+          <div class="od-card-head"><span>Staff applications card</span><button class="od-card-menu">⋮</button></div>
+          <div class="od-chart-wrap"><canvas id="donutChart"></canvas></div>
+          <div class="od-donut-legend">
+            <div><span class="dot pending"></span>100 Pending</div>
+            <div><span class="dot approved"></span>60 Approved</div>
+            <div><span class="dot rejected"></span>40 Rejected</div>
+          </div>
+        </div>
+
+        <div class="od-card od-bars">
+          <div class="od-card-head"><span>Annual payroll summary</span><button class="od-card-menu">⋮</button></div>
+          <div class="od-chart-wrap"><canvas id="barsChart"></canvas></div>
+          <div class="od-bars-legend"><span class="dot net-salary"></span>Net salary <span class="dot tax"></span>Tax <span class="dot loan"></span>Loan</div>
+        </div>
+
+        <div class="od-card od-area">
+          <div class="od-card-head"><span>Total income</span><button class="od-card-menu">⋮</button></div>
+          <div class="od-chart-wrap"><canvas id="areaChart"></canvas></div>
+          <div class="od-area-sub">21% rise in month</div>
+        </div>
+      </div>
+
+      <div class="od-tables">
+        <div class="od-card od-table">
+          <div class="od-card-head"><span>Payment vouchers</span></div>
+          <table>
+            <thead><tr><th>SN</th><th>Subject</th><th>Date</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>01</td><td>Request for FAIRS for October 2025</td><td>29/10/2025</td><td><span class="badge pending">Pending</span></td></tr>
+              <tr><td>02</td><td>Request for project proposal fee</td><td>25/10/2025</td><td><span class="badge approved">Approved</span></td></tr>
+              <tr><td>03</td><td>Request for FAIRS for October 2025</td><td>22/10/2025</td><td><span class="badge approved">Approved</span></td></tr>
+              <tr><td>04</td><td>Request for project proposal fee</td><td>03/10/2025</td><td><span class="badge pending">Pending</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="od-card od-table">
+          <div class="od-card-head"><span>Budget history</span></div>
+          <table>
+            <thead><tr><th>S/N</th><th>Budget ID</th><th>Budgeted Amount (SAR)</th><th>Actual Amount (SAR)</th><th>Date</th></tr></thead>
+            <tbody>
+              <tr><td>01</td><td>002144653</td><td>14,000,000.00</td><td>9,000,000.00</td><td>25/10/2025</td></tr>
+              <tr><td>02</td><td>002144655</td><td>4,000,000.00</td><td>2,000,000.00</td><td>20/10/2025</td></tr>
+              <tr><td>03</td><td>002144659</td><td>8,000,000.00</td><td>5,000,000.00</td><td>12/10/2025</td></tr>
+              <tr><td>04</td><td>002144645</td><td>9,000,000.00</td><td>8,000,000.00</td><td>03/10/2025</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

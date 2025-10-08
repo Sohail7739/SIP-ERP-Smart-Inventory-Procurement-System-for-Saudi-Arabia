@@ -1,0 +1,17 @@
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\bin\Debug\net9.0\SmartInventory.Infrastructure.deps.json
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\bin\Debug\net9.0\SmartInventory.Infrastructure.runtimeconfig.json
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\bin\Debug\net9.0\SmartInventory.Infrastructure.dll
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\bin\Debug\net9.0\SmartInventory.Infrastructure.pdb
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\bin\Debug\net9.0\SmartInventory.Core.dll
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\bin\Debug\net9.0\SmartInventory.Core.pdb
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInventory.Infrastructure.csproj.AssemblyReference.cache
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInventory.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInventory.Infrastructure.AssemblyInfoInputs.cache
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInventory.Infrastructure.AssemblyInfo.cs
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInventory.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInv.9EF9939F.Up2Date
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInventory.Infrastructure.dll
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\refint\SmartInventory.Infrastructure.dll
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInventory.Infrastructure.pdb
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\SmartInventory.Infrastructure.genruntimeconfig.cache
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Infrastructure\obj\Debug\net9.0\ref\SmartInventory.Infrastructure.dll

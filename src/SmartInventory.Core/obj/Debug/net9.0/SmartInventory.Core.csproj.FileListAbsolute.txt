@@ -1,0 +1,11 @@
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\bin\Debug\net9.0\SmartInventory.Core.deps.json
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\bin\Debug\net9.0\SmartInventory.Core.dll
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\bin\Debug\net9.0\SmartInventory.Core.pdb
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\obj\Debug\net9.0\SmartInventory.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\obj\Debug\net9.0\SmartInventory.Core.AssemblyInfoInputs.cache
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\obj\Debug\net9.0\SmartInventory.Core.AssemblyInfo.cs
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\obj\Debug\net9.0\SmartInventory.Core.csproj.CoreCompileInputs.cache
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\obj\Debug\net9.0\SmartInventory.Core.dll
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\obj\Debug\net9.0\refint\SmartInventory.Core.dll
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\obj\Debug\net9.0\SmartInventory.Core.pdb
+D:\Project\Backup\Smart Inventory, Procurement & Distribution ERP\src\SmartInventory.Core\obj\Debug\net9.0\ref\SmartInventory.Core.dll

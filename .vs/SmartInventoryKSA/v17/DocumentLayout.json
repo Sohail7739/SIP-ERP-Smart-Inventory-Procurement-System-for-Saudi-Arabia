@@ -1,0 +1,359 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AAF438-2507-43C7-BF78-9C9997747F4D}|src\\SmartInventory.Infrastructure\\SmartInventory.Infrastructure.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.infrastructure\\services\\vendorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2AAF438-2507-43C7-BF78-9C9997747F4D}|src\\SmartInventory.Infrastructure\\SmartInventory.Infrastructure.csproj|solutionrelative:src\\smartinventory.infrastructure\\services\\vendorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\entities\\transferorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\entities\\transferorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\interfaces\\ivendorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\interfaces\\ivendorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AAF438-2507-43C7-BF78-9C9997747F4D}|src\\SmartInventory.Infrastructure\\SmartInventory.Infrastructure.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.infrastructure\\migrations\\20251006075808_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2AAF438-2507-43C7-BF78-9C9997747F4D}|src\\SmartInventory.Infrastructure\\SmartInventory.Infrastructure.csproj|solutionrelative:src\\smartinventory.infrastructure\\migrations\\20251006075808_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AAF438-2507-43C7-BF78-9C9997747F4D}|src\\SmartInventory.Infrastructure\\SmartInventory.Infrastructure.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.infrastructure\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2AAF438-2507-43C7-BF78-9C9997747F4D}|src\\SmartInventory.Infrastructure\\SmartInventory.Infrastructure.csproj|solutionrelative:src\\smartinventory.infrastructure\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AAF438-2507-43C7-BF78-9C9997747F4D}|src\\SmartInventory.Infrastructure\\SmartInventory.Infrastructure.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.infrastructure\\data\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2AAF438-2507-43C7-BF78-9C9997747F4D}|src\\SmartInventory.Infrastructure\\SmartInventory.Infrastructure.csproj|solutionrelative:src\\smartinventory.infrastructure\\data\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\dtos\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\dtos\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\dtos\\product\\productqueryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\dtos\\product\\productqueryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\entities\\purchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\entities\\purchaseorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\interfaces\\ibranchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\interfaces\\ibranchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\entities\\purchaserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\entities\\purchaserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\entities\\purchaseorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\entities\\purchaseorderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\dtos\\product\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\dtos\\product\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|d:\\project\\backup\\smart inventory, procurement \u0026 distribution erp\\src\\smartinventory.core\\dtos\\branch\\branchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52C7B7C8-E062-4922-8B6C-7B985A4F3F48}|src\\SmartInventory.Core\\SmartInventory.Core.csproj|solutionrelative:src\\smartinventory.core\\dtos\\branch\\branchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VendorService.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Infrastructure\\Services\\VendorService.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Infrastructure\\Services\\VendorService.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Infrastructure\\Services\\VendorService.cs",
+              "RelativeToolTip": "src\\SmartInventory.Infrastructure\\Services\\VendorService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T06:47:15.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransferOrder.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\TransferOrder.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Entities\\TransferOrder.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\TransferOrder.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Entities\\TransferOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:25:11.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IVendorService.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Interfaces\\IVendorService.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Interfaces\\IVendorService.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Interfaces\\IVendorService.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Interfaces\\IVendorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:25:04.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251006075808_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Infrastructure\\Migrations\\20251006075808_InitialCreate.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Infrastructure\\Migrations\\20251006075808_InitialCreate.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Infrastructure\\Migrations\\20251006075808_InitialCreate.cs",
+              "RelativeToolTip": "src\\SmartInventory.Infrastructure\\Migrations\\20251006075808_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:59.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "src\\SmartInventory.Infrastructure\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:58.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Infrastructure\\Data\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Infrastructure\\Data\\DatabaseSeeder.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Infrastructure\\Data\\DatabaseSeeder.cs",
+              "RelativeToolTip": "src\\SmartInventory.Infrastructure\\Data\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:55.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductQueryParams.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\DTOs\\Product\\ProductQueryParams.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\DTOs\\Product\\ProductQueryParams.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\DTOs\\Product\\ProductQueryParams.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\DTOs\\Product\\ProductQueryParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:50.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PurchaseOrder.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\PurchaseOrder.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Entities\\PurchaseOrder.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\PurchaseOrder.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Entities\\PurchaseOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:44.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\DTOs\\Common\\PagedResult.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\DTOs\\Common\\PagedResult.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\DTOs\\Common\\PagedResult.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\DTOs\\Common\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:42.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:33.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Entities\\User.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\User.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:30.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:33.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBranchService.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Interfaces\\IBranchService.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Interfaces\\IBranchService.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Interfaces\\IBranchService.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Interfaces\\IBranchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:32.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Entities\\Notification.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\Notification.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:28.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Entities\\Role.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\Role.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:27.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PurchaseRequest.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\PurchaseRequest.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Entities\\PurchaseRequest.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\PurchaseRequest.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Entities\\PurchaseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:26.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PurchaseOrderItem.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\PurchaseOrderItem.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\Entities\\PurchaseOrderItem.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\Entities\\PurchaseOrderItem.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\Entities\\PurchaseOrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:24.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\DTOs\\Product\\ProductDto.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\DTOs\\Product\\ProductDto.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\DTOs\\Product\\ProductDto.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\DTOs\\Product\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:10.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BranchDto.cs",
+              "DocumentMoniker": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\DTOs\\Branch\\BranchDto.cs",
+              "RelativeDocumentMoniker": "src\\SmartInventory.Core\\DTOs\\Branch\\BranchDto.cs",
+              "ToolTip": "D:\\Project\\Backup\\Smart Inventory, Procurement \u0026 Distribution ERP\\src\\SmartInventory.Core\\DTOs\\Branch\\BranchDto.cs",
+              "RelativeToolTip": "src\\SmartInventory.Core\\DTOs\\Branch\\BranchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:24:03.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
